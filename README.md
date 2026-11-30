@@ -149,3 +149,5 @@ Tests cover primality, Sophie Germain prime identification, known prime counts, 
 ## Author
 
 Athena Georgelas — B.S. Mathematics, Virginia Tech.
+
+**AI support was used in the latter half of this README to formalize computational instructions for users**
